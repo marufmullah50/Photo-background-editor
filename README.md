@@ -54,15 +54,10 @@ Download the edited image.
 Use Reset to edit another image.
 
 Requirements
-Python 3.12 (recommended)
-
-Streamlit
-
-Pillow
-
-rembg
-
-onnxruntime
+streamlit==1.25.0
+Pillow==10.1.0
+rembg==2.1.2
+onnxruntime==1.16.1
 
 Notes
 The first run downloads the U²-Net ONNX model (~176MB) and caches it locally.
