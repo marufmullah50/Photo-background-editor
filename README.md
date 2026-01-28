@@ -19,7 +19,7 @@ A simple **Streamlit app** to remove the background of any image and replace it 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/photo-background-editor.git
+git clone https://github.com/marufmullah50/Photo-background-editor-Streamlit-App.git
 cd photo-background-editor
 (Optional) Create a virtual environment:
 
